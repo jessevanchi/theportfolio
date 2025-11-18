@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>my portfolio Site</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+/>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+    }
+    .btn.whatsapp {
+    background: #25D366; /* WhatsApp green */
+    color: white;
+    padding: 10px 20px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: 0.3s;
+}
+
+.btn.whatsapp:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #315e08;
+     background: #1cbb56;
+}
+
+.btn.whatsapp i {
+    font-size: 18px;
+}
+
+    body {
+      background: #0f0f0f;
+      color: #fff;
+      overflow-x: hidden;
+      margin: 0px;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: rgba(0,0,0,0.8);
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+    }
+    @media (max-width: 868px) {
+  header {
+     padding: 20px 10px;
+  }
+
+
+}
+    
+
+    header .logo {
+      font-size: 24px;
+      font-weight: 600;
+      color: #f5c518;
+    }
+
+
+    section {
+      min-height: 100vh;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 100px 20px 50px;
+      position: relative;
+    }
+
+    .hero {
+      background: url('cc.webp') center/cover no-repeat;
+      color: #111111;
+      display: flex;
+      flex-direction: column;
+    }
+    .hero h1:hover{
+       transform: scale(1.05);
+        text-shadow: 0 0 20px #f5c518;
+    }
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 20px;
+     
+    }
+
+    .hero p {
+      font-size: 20px;
+      max-width: 600px;
+      margin-bottom: 30px;
+      text-shadow: 0 0 10px #000;
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 50px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(10px);
+      padding: 20px;
+      border-radius: 12px;
+      width: 250px;
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 20px #f5c518;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      font-size: 20px;
+    }
+
+    .card p {
+      font-size: 16px;
+      color: #ddd;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      background: #111;
+      margin-top: 40px;
+      font-size: 14px;
+      color: #aaa;
+    }
+    .projects{   
+      display: flex;
+      flex-wrap: wrap;
+      gap: 200px;
+      position: relative;
+       justify-content: center;
+    }
+    /* For tablets */
+@media (max-width: 992px) {
+  .projects {
+    gap: 80px; /* reduced */
+  }
+}
+
+/* For phones */
+@media (max-width: 768px) {
+  .projects {
+    flex-direction: column; /* stack vertically */
+    align-items: center;
+    gap: 40px; /* perfect spacing */
+  }
+
+  .plp, .opp {
+    width: 90%;
+    max-width: 500px;
+  }
+}
+@media (max-width: 768px) {
+  .plp p {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .plp p:nth-of-type(2) {
+    display: none;
+  }
+}
+
+    #projects{
+    background: linear-gradient(to bottom, rgb(252, 251, 251),rgb(7, 9, 43));
+
+    }
+    .plp{
+      max-width: 500px;
+      background-color: #2b2a2a;
+      text-align: center;
+      padding: 70px 40px;
+      border-radius: 25px;
+      box-shadow: 0 0 20px #353433;
+      font-size: large;
+    }
+    .plp:hover{
+       box-shadow: 0 0 20px  #4e3f07;
+      border-radius: 30px;
+      background-color: #2f2d36;
+      color: #f8e18f;
+       font-size: larger;
+    }
+    .plp h2{
+      color: #f5c518;
+    }
+    #about p{
+      max-width: 700px;
+      text-align: center;
+      align-items: center;
+      justify-content: center;
+      
+    
+    }
+    #about{
+      text-align: center;
+      align-items: center;
+      justify-content: center;
+        display: flex;
+      flex-direction: column;
+      
+    }
+    #contact{
+      margin-bottom: 20px;
+       text-align: center;
+      align-items: center;
+      justify-content: center;
+
+    }
+    .social-overlay {
+  margin-bottom: 20px;
+       text-align: center;
+      align-items: center;
+      justify-content: center;
+  display: flex;
+  gap: 24px;
+ 
+}
+
+.social-overlay a {
+  font-size: 2rem;
+  transition: transform 0.3s ease, text-shadow 0.3s ease;
+}
+
+/* Target the icon inside each link */
+.social-overlay a i {
+  transition: inherit;
+}
+
+/* Brand Colors + Glow */
+.social-overlay a.instagram i {
+  color: #E1306C; /* Instagram pink */
+}
+.social-overlay a.instagram:hover i {
+  text-shadow: 0 0 20px #E1306C;
+  transform: scale(1.2);
+}
+
+.social-overlay a.snapchat i {
+  color: #FFFC00; /* Snapchat yellow */
+}
+.social-overlay a.snapchat:hover i {
+  text-shadow: 0 0 20px #FFFC00;
+  transform: scale(1.2);
+}
+
+.social-overlay a.tiktok i {
+  color: #69C9D0; /* TikTok cyan */
+}
+.social-overlay a.tiktok:hover i {
+  text-shadow: 0 0 20px #69C9D0;
+  transform: scale(1.2);
+}
+
+.social-overlay a.link i {
+  color: #AAAAAA; /* Neutral grey for links */
+}
+.social-overlay a.link:hover i {
+  text-shadow: 0 0 20px #FFFFFF;
+  transform: scale(1.2);
+}
+    .wew{
+ background: linear-gradient(to right, #6dff5b, #f5c518);
+ height: 5px;
+ width: 160px;
+ border-radius: 20px;
+ position: relative;
+ 
+    }
+  
+    .ring-chart {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    background: conic-gradient(
+        #ff5b5b 0% 30%,          /* HTML */
+        #5b9dff 30% 55%,         /* CSS */
+        #ffe45b 55% 75%,         /* JS */
+        #6dff5b 75% 90%,         /* Graphic Design */
+        #b55bff 90% 100%         /* Video Editing */
+    );
+
+    /* Creates the border-only ring */
+    -webkit-mask: radial-gradient(circle, transparent 61%, black 63%);
+    mask: radial-gradient(circle, transparent 61%, black 63%);
+
+    margin: 20px auto;
+}
+
+/* Legend */
+.legend {
+    width: 250px;
+    margin: 0 auto;
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+}
+
+.legend div {
+    margin: 5px 0;
+    display: flex;
+    align-items: center;
+}
+
+.box {
+    width: 15px;
+    height: 15px;
+    display: inline-block;
+    margin-right: 8px;
+}
+
+/* Must match pie colors */
+.box.html { background: #ff5b5b; }
+.box.css { background: #5b9dff; }
+.box.js { background: #ffe45b; }
+.box.design { background: #6dff5b; }
+.box.video { background: #b55bff; }
+
+    /* Responsive */
+  
+    
+  
+ 
+     nav {
+       
+        padding: 15px 40px;
+        border-radius: 50px;
+        display: flex;
+        gap: 30px;
+        position: relative;
+        
+      }
+      nav a {
+        position: relative;
+        color: white;
+         margin-left: 30px;
+      font-weight: 500;
+        text-decoration: none;
+        font-size: 18px;
+        font-weight: 500;
+        transition: color 0.3s ease;
+      }
+      nav a::before {
+        content: "";
+        position: absolute;
+        bottom: -6px;
+        left: 0;
+        width: 0%;
+        height: 3px;
+        background: linear-gradient(90deg, #ff0080, #7928ca);
+        transition: width 0.3s ease;
+        border-radius: 2px;
+      }
+      nav a:hover::before {
+        width: 100%;
+      }
+      nav a:hover {
+      
+          color: #f5c518;
+      }
+
+      /* Active animation effect */
+      .active {
+        color: #ff0080;
+      }
+      .active::before {
+        width: 100%;
+      }
+      .menu-toggle {
+  display: none;
+  font-size: 24px;
+  background: none;
+  border: none;
+  color: #f5c518;
+   cursor: pointer;
+  transition: 0.3s ease;
+ 
+}
+.menu-toggle.active {
+  transform: rotate(90deg);
+  color: #ff4f4f;
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none; /* hide links by default */
+    flex-direction: column;
+    background: rgba(0,0,0,0.8);
+    position: absolute;
+    top: 60px;
+    gap: 20px;
+    right: 10px;
+    width: 200px;
+    padding: 10px;
+    border-radius: 20px;
+  }
+
+  .nav-links.active {
+    display: flex; /* show when active */
+  }
+   .nav-links a {
+    margin-left: 0;
+    padding: 5px 0;
+    font-size: 16px;
+    position: relative;
+    text-align: left;
+  }
+
+  /* Keep the gradient underline */
+  .nav-links a::before {
+    bottom: 0;
+    height: 2px;
+  }
+
+  .menu-toggle {
+    display: block; /* show hamburger on mobile */
+  }
+}
+/* Loader wrapper */
+#loader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, #e5e3ee,#9c7aa5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  z-index: 99999;
+}
+
+/* Each vertical line */
+
+
+/* 3-color gradients for each line */
+.l1 { background: linear-gradient(#ff4d4d, #ff6b6b, #ffd485); animation-delay: 0s; }
+.l2 { background: linear-gradient(#ffd24d, #ffe36b, #ffa285); animation-delay: 0.15s; }
+.l3 { background: linear-gradient(#4db8ff, #6bc7ff, #93ff85); animation-delay: 0.3s; }
+.l4 { background: linear-gradient(#6bff4d, #85ff6b, #8591ff); animation-delay: 0.45s; }
+.l5 { background: linear-gradient(#b44dff, #c86bff, #ff85c2); animation-delay: 0.6s; }
+
+/* Up & down animation */
+@keyframes wave {
+  0% { transform: translateY(0); }
+  25% { transform: translateY(-40px); }
+  50% { transform: translateY(0); }
+  75% { transform: translateY(40px); }
+  100% { transform: translateY(0); }
+}
+
+.line {
+  width: 12px;
+  height: 90px;
+  border-radius: 25px;
+  animation: wave 0.9s ease-in-out infinite;
+}
+@media (max-width: 768px) {
+  .line {
+   width: 6px;
+  height: 50px;
+  border-radius: 25px;
+  animation: wave 0.9s ease-in-out infinite;
+  }
+  #loader {
+  gap: 10px;
+
+}
+}
+
+/* Wave delay for smooth water-like movement */
+.l1 { animation-delay: 0s; }
+.l2 { animation-delay: 0.1s; }
+.l3 { animation-delay: 0.2s; }
+.l4 { animation-delay: 0.3s; }
+.l5 { animation-delay: 0.4s; }
+
+
+  </style>
+</head>
+<body>
+  <div id="loader">
+  <div class="line l1"></div>
+  <div class="line l2"></div>
+  <div class="line l3"></div>
+  <div class="line l4"></div>
+  <div class="line l5"></div>
+</div>
+
+
+  <header>
+    <div class="logo">portfolio</div>
+    
+           </div>
+    <nav id="nav">
+       <button class="menu-toggle"><i class="fas fa-bars"></i></button> <!-- hamburger icon -->
+      <div class="nav-links" >
+       <a href="#home" >Home</a>
+      <a href="#projects">About</a>
+      <a href="#about">Projects</a>
+      <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h1>Welcome to My Portfolio</h1>
+    <p> creative developer
+      <br/>
+      Front-End Developer • Graphic Designer • Video Editor📎.
+    </p>
+   
+   <a href="https://wa.me/2347048663649?text=Hi!%20I%20am%20interested%20in%20your%20services." target="_blank" class="btn whatsapp"  onclick="alert('Chat on WhatsApp')">
+    <i class="fab fa-whatsapp"></i> Chat with me on WhatsApp
+</a>
+  </section>
+    <section id="projects" >
+    
+   <div class="projects">
+   <div class="plp">
+    <h2> About Me</h2>
+   <center> <div class="wew"></div></center>
+   <br/>
+     <p>I’m a creative developer who loves solving problems
+       with design and code. Whether it’s building a website,
+        designing graphics, or shaping a brand identity, I
+       bring clarity, modern style, and purpose to every
+        project.</p>
+        <p>Every project I create is built with intention, 
+          creativity, and attention to detail. Whether it’s a
+           website, a design, or a visual concept, I focus on 
+          delivering work that connects, communicates, and stands
+           out.</p>
+   </div>
+          
+           
+<div class="opp">
+              <h1 class="profile-img">skills</h1>
+<div class="ring-chart"></div>
+
+<div class="legend">
+    <div><span class="box html"></span> HTML – 30%</div>
+    <div><span class="box css"></span> CSS – 25%</div>
+    <div><span class="box js"></span> JavaScript – 20%</div>
+    <div><span class="box design"></span> Graphic Design – 15%</div>
+    <div><span class="box video"></span> Video Editing – 10%</div>
+</div>
+
+</div>
+   </div>       
+  </section>
+
+  <section id="about">
+    <h2>My Projects</h2>
+    <br/>
+    <p> From dynamic web interfaces to polished visual 
+      designs, these projects represent my passion for
+       creating fast, modern, and impactful digital
+       work. Explore each one to see my process and results</p>
+    <div class="cards">
+      <div class="card">
+         <a href="https://jessevanchi.github.io/pro/" target="_blank" >
+        <img src="Screenshot (239).png" alt="Card Image 1">
+        </a>
+        <h3>Spacecraft Biologist Website</h3>
+        <p>Website for space biology research.</p>
+      </div>
+      <div class="card">
+         <a href="https://jessevanchi.github.io/nid/" target="_blank">
+        <img src="Screenshot (240).png" alt="Card Image 2">
+        </a>
+        <h3>Profile Links</h3>
+        <p>A Central hub that brings all social media profiles together .</p>
+      </div>
+      <div class="card">
+        <a href="https://jessevanchi.github.io/find/" target="_blank">
+        <img src="Screenshot (241).png" alt="Card Image 3">
+        </a>
+        <h3>AutoHub Website</h3>
+        <p>An automotive website showcasing car models</p>
+      </div>
+    </div>
+  </section>
+
+  <div id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: jessechukwudi04@gmail.com</p>
+    <p>Phone: +234 7048663649</p>
+     <a href="https://wa.me/2347048663649?text=Hi!%20I%20am%20interested%20in%20your%20services." target="_blank" class="btn whatsapp"  onclick="alert('Chat on WhatsApp')">
+    <i class="fab fa-whatsapp"></i> Chat with me on WhatsApp
+</a>
+<br/>
+<br/>
+
+<div class="fade-overlay"></div>
+     <div class="social-overlay">
+  <a href="https://www.instagram.com/vanchi_cage/#" target="_blank" class="instagram"><i class="fab fa-instagram"></i></a>
+  <a href="https://x.com/vanchi_cage" target="_blank" class="snapchat"><i class="fa-brands fa-x-twitter"></i></a>
+  <a href="https://www.tiktok.com/@jjayblu" target="_blank" class="tiktok"><i class="fab fa-tiktok"></i></a>
+  <a href="http://www.youtube.com/@drillorigin" target="_blank" class="link"><i class="fa-brands fa-youtube"></i></a>
+</div>
+
+</div>
+
+  <footer>
+    &copy; 2025 Myportfolio.jessechukwudi04@gmail.com.
+  </footer>
+
+  <script>
+    // Example JS: Smooth scrolling for navigation links
+    document.querySelectorAll('nav a').forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        document.querySelector(link.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+    
+   const menuToggle = document.querySelector('.menu-toggle');
+const navLinks = document.querySelector('.nav-links');
+const toggleIcon = menuToggle.querySelector('i');
+
+menuToggle.addEventListener('click', () => {
+  navLinks.classList.toggle('active');
+  menuToggle.classList.toggle('active');
+
+  // Change hamburger to X
+  if (navLinks.classList.contains('active')) {
+    toggleIcon.classList.remove('fa-bars');
+    toggleIcon.classList.add('fa-times');  // X icon
+  } else {
+    toggleIcon.classList.remove('fa-times');
+    toggleIcon.classList.add('fa-bars');   // Back to hamburger
+  }
+});
+
+
+document.body.classList.add("loading");
+
+  window.addEventListener("load", () => {
+    const loader = document.getElementById("loader");
+    
+    loader.style.opacity = "0";
+    loader.style.transition = "1.3s ease";
+
+    setTimeout(() => {
+      loader.style.display = "none";
+      document.body.classList.remove("loading");
+    }, 1300);
+  });
+
+  </script>
+
+</body>
+</html>
